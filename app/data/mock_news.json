@@ -1,0 +1,404 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "HDFC Bank announces 15% dividend, board approves stock buyback",
+      "content": "HDFC Bank, India's largest private sector lender, announced a dividend of 15% for FY2025. The board also approved a stock buyback program worth Rs 2,500 crore. The bank reported a net profit of Rs 16,372 crore for the quarter, up 20% year-on-year.",
+      "source": "Economic Times",
+      "published_at": "2025-11-28T09:00:00Z",
+      "url": "https://economictimes.com/hdfc-dividend"
+    },
+    {
+      "id": 2,
+      "title": "RBI raises repo rate by 25bps to 6.75%, citing inflation concerns",
+      "content": "The Reserve Bank of India increased the repo rate by 25 basis points to 6.75% in its latest monetary policy review. RBI Governor cited persistent inflation pressures and global uncertainty as key factors behind the decision. The rate hike is expected to impact lending rates across banks.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-28T10:30:00Z",
+      "url": "https://moneycontrol.com/rbi-repo-rate"
+    },
+    {
+      "id": 3,
+      "title": "ICICI Bank opens 500 new branches across Tier-2 cities",
+      "content": "ICICI Bank announced an aggressive expansion plan with 500 new branches in Tier-2 and Tier-3 cities. The expansion aims to capture the growing retail banking market in smaller towns. The bank expects these branches to be operational by Q2 FY2026.",
+      "source": "Business Standard",
+      "published_at": "2025-11-28T11:00:00Z",
+      "url": "https://business-standard.com/icici-expansion"
+    },
+    {
+      "id": 4,
+      "title": "Banking sector NPAs decline to 5-year low, credit growth at 16%",
+      "content": "The Indian banking sector reported a significant improvement in asset quality with gross NPAs falling to a 5-year low of 3.2%. Credit growth remained robust at 16% year-on-year, driven by retail and MSME lending. Analysts expect the trend to continue.",
+      "source": "LiveMint",
+      "published_at": "2025-11-28T11:30:00Z",
+      "url": "https://livemint.com/banking-npa"
+    },
+    {
+      "id": 5,
+      "title": "Reserve Bank hikes interest rates by 0.25% in surprise move",
+      "content": "In an unexpected decision, the Reserve Bank of India raised interest rates by 0.25 percentage points. The move caught markets off guard as most analysts had predicted a pause. Banking stocks fell sharply following the announcement.",
+      "source": "Financial Express",
+      "published_at": "2025-11-28T10:45:00Z",
+      "url": "https://financialexpress.com/rbi-hike"
+    },
+    {
+      "id": 6,
+      "title": "TCS wins $2 billion digital transformation deal from UK retailer",
+      "content": "Tata Consultancy Services secured a landmark $2 billion deal with a major UK retail chain for digital transformation services. The 10-year contract involves cloud migration, AI implementation, and customer experience enhancement. TCS shares rose 3% on the news.",
+      "source": "Economic Times",
+      "published_at": "2025-11-28T12:00:00Z",
+      "url": "https://economictimes.com/tcs-deal"
+    },
+    {
+      "id": 7,
+      "title": "Infosys partners with Microsoft for generative AI solutions",
+      "content": "Infosys announced a strategic partnership with Microsoft to develop enterprise generative AI solutions. The collaboration will leverage Azure OpenAI services and Infosys's industry expertise. The partnership is expected to generate significant revenue over the next three years.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-28T12:30:00Z",
+      "url": "https://moneycontrol.com/infosys-microsoft"
+    },
+    {
+      "id": 8,
+      "title": "IT sector faces headwinds as US clients cut discretionary spending",
+      "content": "Indian IT companies are bracing for challenging times as US clients reduce discretionary technology spending. Industry analysts predict slower growth in FY2026. Companies like TCS, Infosys, and Wipro are expected to be impacted by the trend.",
+      "source": "Business Standard",
+      "published_at": "2025-11-28T13:00:00Z",
+      "url": "https://business-standard.com/it-slowdown"
+    },
+    {
+      "id": 9,
+      "title": "Wipro announces 5% workforce reduction amid global restructuring",
+      "content": "Wipro Ltd announced plans to reduce its workforce by 5% as part of a global restructuring exercise. The move is aimed at improving operational efficiency and margins. The company emphasized that affected employees will receive comprehensive severance packages.",
+      "source": "LiveMint",
+      "published_at": "2025-11-28T13:30:00Z",
+      "url": "https://livemint.com/wipro-layoffs"
+    },
+    {
+      "id": 10,
+      "title": "Reliance Industries to invest Rs 75,000 crore in green energy",
+      "content": "Reliance Industries announced a massive Rs 75,000 crore investment in renewable energy over the next five years. The investment will cover solar manufacturing, hydrogen production, and battery storage. The company aims to achieve net-zero emissions by 2035.",
+      "source": "Economic Times",
+      "published_at": "2025-11-28T14:00:00Z",
+      "url": "https://economictimes.com/reliance-green"
+    },
+    {
+      "id": 11,
+      "title": "ONGC discovers major oil field in Krishna-Godavari basin",
+      "content": "Oil and Natural Gas Corporation announced the discovery of a significant oil and gas field in the Krishna-Godavari basin. Initial estimates suggest reserves of 500 million barrels of oil equivalent. Production is expected to commence in 2027.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-28T14:30:00Z",
+      "url": "https://moneycontrol.com/ongc-discovery"
+    },
+    {
+      "id": 12,
+      "title": "Oil prices surge 5% on Middle East tensions, energy stocks rally",
+      "content": "Global crude oil prices jumped 5% following escalating tensions in the Middle East. Indian oil and gas stocks including ONGC, Oil India, and Reliance Industries saw significant gains. Analysts expect volatility to continue in the near term.",
+      "source": "Business Standard",
+      "published_at": "2025-11-28T15:00:00Z",
+      "url": "https://business-standard.com/oil-surge"
+    },
+    {
+      "id": 13,
+      "title": "Tata Motors reports record EV sales, market share crosses 15%",
+      "content": "Tata Motors achieved a milestone with record electric vehicle sales in November. The company's EV market share crossed 15%, driven by strong demand for Nexon EV and Punch EV. Tata Motors expects EV sales to double in the next fiscal year.",
+      "source": "LiveMint",
+      "published_at": "2025-11-28T15:30:00Z",
+      "url": "https://livemint.com/tata-ev"
+    },
+    {
+      "id": 14,
+      "title": "Maruti Suzuki launches new hybrid variants, targets 30% fuel efficiency gain",
+      "content": "Maruti Suzuki India unveiled new strong hybrid variants of its popular models including Swift and Dzire. The hybrid technology promises 30% better fuel efficiency. The launch is part of Maruti's strategy to transition towards cleaner mobility.",
+      "source": "Financial Express",
+      "published_at": "2025-11-28T16:00:00Z",
+      "url": "https://financialexpress.com/maruti-hybrid"
+    },
+    {
+      "id": 15,
+      "title": "Auto sector sales rise 12% in November, festive demand drives growth",
+      "content": "The Indian automobile sector reported a 12% increase in sales during November, buoyed by festive season demand. Two-wheelers led the growth with 15% increase, followed by passenger vehicles at 10%. Industry expects momentum to continue.",
+      "source": "Economic Times",
+      "published_at": "2025-11-28T16:30:00Z",
+      "url": "https://economictimes.com/auto-sales"
+    },
+    {
+      "id": 16,
+      "title": "Central bank raises policy rate 25bps, signals hawkish stance",
+      "content": "The Reserve Bank of India's Monetary Policy Committee raised the policy rate by 25 basis points, signaling a hawkish approach to combat inflation. The central bank revised its inflation forecast upward to 5.4% for FY2026.",
+      "source": "Trade Brains",
+      "published_at": "2025-11-28T10:50:00Z",
+      "url": "https://tradebrains.com/rbi-policy"
+    },
+    {
+      "id": 17,
+      "title": "SBI reports highest-ever quarterly profit of Rs 18,000 crore",
+      "content": "State Bank of India posted its highest-ever quarterly profit of Rs 18,000 crore for Q2 FY2026. The results were driven by strong loan growth and improved asset quality. SBI's net interest margin expanded to 3.4%.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-28T17:00:00Z",
+      "url": "https://moneycontrol.com/sbi-results"
+    },
+    {
+      "id": 18,
+      "title": "Axis Bank completes acquisition of Citibank's retail business",
+      "content": "Axis Bank announced the successful completion of its acquisition of Citibank's retail business in India. The deal adds 2.5 million customers and Rs 85,000 crore in assets. Integration is expected to be completed by March 2026.",
+      "source": "Business Standard",
+      "published_at": "2025-11-28T17:30:00Z",
+      "url": "https://business-standard.com/axis-citi"
+    },
+    {
+      "id": 19,
+      "title": "SEBI introduces new regulations for algorithmic trading",
+      "content": "The Securities and Exchange Board of India announced new regulations for algorithmic and high-frequency trading. The rules mandate risk controls and audit trails for all algo trades. Implementation deadline is set for April 2026.",
+      "source": "LiveMint",
+      "published_at": "2025-11-28T18:00:00Z",
+      "url": "https://livemint.com/sebi-algo"
+    },
+    {
+      "id": 20,
+      "title": "HDFC Bank's private sector rival reports strong quarterly results",
+      "content": "Following HDFC Bank's stellar performance, ICICI Bank also reported strong quarterly results with profit rising 18% year-on-year. The private banking sector continues to outperform public sector peers in profitability metrics.",
+      "source": "Financial Express",
+      "published_at": "2025-11-28T18:30:00Z",
+      "url": "https://financialexpress.com/private-banks"
+    },
+    {
+      "id": 21,
+      "title": "Pharma sector outlook positive as US FDA approvals accelerate",
+      "content": "Indian pharmaceutical companies received a record number of US FDA approvals in 2025. Sun Pharma, Dr. Reddy's, and Cipla led the pack with multiple product approvals. The sector is expected to see strong export growth in FY2026.",
+      "source": "Economic Times",
+      "published_at": "2025-11-27T09:00:00Z",
+      "url": "https://economictimes.com/pharma-fda"
+    },
+    {
+      "id": 22,
+      "title": "Sun Pharma acquires US biotech firm for $500 million",
+      "content": "Sun Pharmaceutical Industries announced the acquisition of a US-based biotech company for $500 million. The acquisition strengthens Sun Pharma's specialty drugs portfolio. The deal is expected to be EPS accretive from FY2027.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-27T10:00:00Z",
+      "url": "https://moneycontrol.com/sun-pharma-acquisition"
+    },
+    {
+      "id": 23,
+      "title": "Dr. Reddy's launches generic version of blockbuster drug in US",
+      "content": "Dr. Reddy's Laboratories launched the generic version of a $2 billion blockbuster drug in the US market. The company secured 180-day exclusivity for the product. Analysts estimate the launch could add Rs 500 crore to annual revenues.",
+      "source": "Business Standard",
+      "published_at": "2025-11-27T11:00:00Z",
+      "url": "https://business-standard.com/dr-reddys"
+    },
+    {
+      "id": 24,
+      "title": "Steel prices rise 8% as China cuts production, Tata Steel benefits",
+      "content": "Global steel prices increased 8% following China's announcement of production cuts. Indian steel manufacturers including Tata Steel, JSW Steel, and SAIL are expected to benefit from improved realizations. Tata Steel shares gained 5%.",
+      "source": "LiveMint",
+      "published_at": "2025-11-27T12:00:00Z",
+      "url": "https://livemint.com/steel-prices"
+    },
+    {
+      "id": 25,
+      "title": "JSW Steel announces capacity expansion to 50 MTPA",
+      "content": "JSW Steel unveiled plans to expand production capacity to 50 million tonnes per annum by 2030. The expansion involves Rs 65,000 crore investment across multiple sites. The company expects to maintain market leadership in Indian steel sector.",
+      "source": "Financial Express",
+      "published_at": "2025-11-27T13:00:00Z",
+      "url": "https://financialexpress.com/jsw-expansion"
+    },
+    {
+      "id": 26,
+      "title": "Metal sector rallies on China stimulus hopes",
+      "content": "Indian metal stocks rallied sharply on expectations of economic stimulus from China. Tata Steel, Hindalco, and Vedanta gained between 4-7%. Analysts believe sustained China recovery could support metal prices.",
+      "source": "Economic Times",
+      "published_at": "2025-11-27T14:00:00Z",
+      "url": "https://economictimes.com/metal-rally"
+    },
+    {
+      "id": 27,
+      "title": "Adani Ports reports record cargo volumes in November",
+      "content": "Adani Ports and SEZ reported record cargo handling volumes of 35 million metric tonnes in November. The company's market share in Indian port sector reached 27%. Adani Ports remains bullish on growth trajectory.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-27T15:00:00Z",
+      "url": "https://moneycontrol.com/adani-ports"
+    },
+    {
+      "id": 28,
+      "title": "Infrastructure sector gets Rs 10 lakh crore budget allocation",
+      "content": "The government announced Rs 10 lakh crore allocation for infrastructure development in the upcoming budget. Roads, railways, and ports are expected to receive maximum allocation. L&T, Adani Ports, and IRB Infra are likely beneficiaries.",
+      "source": "Business Standard",
+      "published_at": "2025-11-27T16:00:00Z",
+      "url": "https://business-standard.com/infra-budget"
+    },
+    {
+      "id": 29,
+      "title": "L&T wins Rs 15,000 crore railway contract",
+      "content": "Larsen & Toubro secured a mega Rs 15,000 crore contract from Indian Railways for track modernization. The project spans five years and covers 2,000 km of railway lines. L&T's order book now stands at Rs 4.5 lakh crore.",
+      "source": "LiveMint",
+      "published_at": "2025-11-27T17:00:00Z",
+      "url": "https://livemint.com/lt-railway"
+    },
+    {
+      "id": 30,
+      "title": "Real estate sector sees 20% growth in housing sales",
+      "content": "Indian real estate sector witnessed 20% growth in housing sales during festive season. DLF, Godrej Properties, and Prestige Estates reported strong booking numbers. Tier-2 cities emerged as key growth drivers.",
+      "source": "Financial Express",
+      "published_at": "2025-11-27T18:00:00Z",
+      "url": "https://financialexpress.com/realty-sales"
+    },
+    {
+      "id": 31,
+      "title": "DLF launches luxury project worth Rs 8,000 crore in Gurugram",
+      "content": "DLF announced the launch of a luxury residential project in Gurugram with revenue potential of Rs 8,000 crore. The project targets ultra-high-net-worth individuals. Pre-launch bookings exceeded Rs 2,000 crore.",
+      "source": "Economic Times",
+      "published_at": "2025-11-26T09:00:00Z",
+      "url": "https://economictimes.com/dlf-launch"
+    },
+    {
+      "id": 32,
+      "title": "Telecom sector tariff hikes boost ARPU across operators",
+      "content": "Recent tariff increases by telecom operators have led to significant ARPU improvements. Reliance Jio, Bharti Airtel, and Vodafone Idea reported 10-15% increase in average revenue per user. Telecom stocks rallied on improved outlook.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-26T10:00:00Z",
+      "url": "https://moneycontrol.com/telecom-arpu"
+    },
+    {
+      "id": 33,
+      "title": "Bharti Airtel acquires 5G spectrum worth Rs 20,000 crore",
+      "content": "Bharti Airtel acquired additional 5G spectrum in the latest auction for Rs 20,000 crore. The acquisition strengthens Airtel's 5G coverage in key circles. The company now has pan-India 5G network presence.",
+      "source": "Business Standard",
+      "published_at": "2025-11-26T11:00:00Z",
+      "url": "https://business-standard.com/airtel-5g"
+    },
+    {
+      "id": 34,
+      "title": "Vodafone Idea raises Rs 15,000 crore through rights issue",
+      "content": "Vodafone Idea successfully completed its Rs 15,000 crore rights issue with strong investor participation. The funds will be used for network expansion and debt reduction. VI shares jumped 10% on the news.",
+      "source": "LiveMint",
+      "published_at": "2025-11-26T12:00:00Z",
+      "url": "https://livemint.com/vi-rights"
+    },
+    {
+      "id": 35,
+      "title": "FMCG sector faces margin pressure from rising input costs",
+      "content": "Fast-moving consumer goods companies are facing margin pressure due to rising raw material costs. HUL, ITC, and Nestle have warned of potential price hikes. Rural demand remains muted adding to sector challenges.",
+      "source": "Financial Express",
+      "published_at": "2025-11-26T13:00:00Z",
+      "url": "https://financialexpress.com/fmcg-margins"
+    },
+    {
+      "id": 36,
+      "title": "HUL announces Rs 5,000 crore investment in manufacturing",
+      "content": "Hindustan Unilever announced Rs 5,000 crore investment to expand manufacturing capacity over three years. The investment covers new plants in Tamil Nadu and Gujarat. HUL aims to localize more products to reduce costs.",
+      "source": "Economic Times",
+      "published_at": "2025-11-26T14:00:00Z",
+      "url": "https://economictimes.com/hul-investment"
+    },
+    {
+      "id": 37,
+      "title": "ITC's hotel business demerger gets shareholder approval",
+      "content": "ITC's proposed demerger of its hotel business received overwhelming shareholder approval. The hotel business will be listed as a separate entity. The demerger is expected to unlock significant value for shareholders.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-26T15:00:00Z",
+      "url": "https://moneycontrol.com/itc-demerger"
+    },
+    {
+      "id": 38,
+      "title": "Cement sector demand surges on infrastructure push",
+      "content": "Indian cement industry reported 15% volume growth driven by government infrastructure projects. UltraTech Cement, Ambuja Cements, and Shree Cement are primary beneficiaries. Capacity utilization improved to 75%.",
+      "source": "Business Standard",
+      "published_at": "2025-11-26T16:00:00Z",
+      "url": "https://business-standard.com/cement-demand"
+    },
+    {
+      "id": 39,
+      "title": "UltraTech Cement acquires Kesoram's cement business",
+      "content": "UltraTech Cement announced the acquisition of Kesoram Industries' cement business for Rs 7,600 crore. The deal adds 14 MTPA capacity to UltraTech's portfolio. The acquisition consolidates UltraTech's market leadership.",
+      "source": "LiveMint",
+      "published_at": "2025-11-26T17:00:00Z",
+      "url": "https://livemint.com/ultratech-kesoram"
+    },
+    {
+      "id": 40,
+      "title": "Aviation sector traffic crosses pre-pandemic levels",
+      "content": "Indian aviation sector passenger traffic surpassed pre-pandemic levels for the first time. IndiGo, Air India, and SpiceJet reported strong load factors. International routes showed particularly robust recovery.",
+      "source": "Financial Express",
+      "published_at": "2025-11-26T18:00:00Z",
+      "url": "https://financialexpress.com/aviation-recovery"
+    },
+    {
+      "id": 41,
+      "title": "IndiGo places order for 500 Airbus aircraft worth $50 billion",
+      "content": "IndiGo announced the largest aircraft order in Indian aviation history, ordering 500 Airbus A320neo family aircraft. The deal is valued at $50 billion at list prices. Deliveries will span 2030-2040.",
+      "source": "Economic Times",
+      "published_at": "2025-11-25T09:00:00Z",
+      "url": "https://economictimes.com/indigo-order"
+    },
+    {
+      "id": 42,
+      "title": "Power sector reforms attract Rs 50,000 crore private investment",
+      "content": "Government's power sector reforms have attracted Rs 50,000 crore in private investment commitments. NTPC, Power Grid, and Tata Power are major beneficiaries. Renewable energy projects account for 60% of investments.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-25T10:00:00Z",
+      "url": "https://moneycontrol.com/power-reforms"
+    },
+    {
+      "id": 43,
+      "title": "Tata Power commissions 1 GW solar capacity",
+      "content": "Tata Power commissioned 1 GW of new solar generation capacity, the largest single addition by any Indian company. The projects are located in Rajasthan and Gujarat. Tata Power's renewable portfolio now exceeds 5 GW.",
+      "source": "Business Standard",
+      "published_at": "2025-11-25T11:00:00Z",
+      "url": "https://business-standard.com/tata-power-solar"
+    },
+    {
+      "id": 44,
+      "title": "Insurance sector premiums grow 18% in first half",
+      "content": "Indian insurance sector reported 18% premium growth in H1 FY2026. HDFC Life, SBI Life, and ICICI Prudential led life insurance growth. Health insurance segment showed 25% growth.",
+      "source": "LiveMint",
+      "published_at": "2025-11-25T12:00:00Z",
+      "url": "https://livemint.com/insurance-growth"
+    },
+    {
+      "id": 45,
+      "title": "HDFC Life launches innovative retirement product",
+      "content": "HDFC Life Insurance launched an innovative retirement savings product with guaranteed returns. The product targets the growing retirement planning market. Early sales have exceeded expectations.",
+      "source": "Financial Express",
+      "published_at": "2025-11-25T13:00:00Z",
+      "url": "https://financialexpress.com/hdfc-life"
+    },
+    {
+      "id": 46,
+      "title": "E-commerce sector GMV to cross $100 billion this festive season",
+      "content": "Indian e-commerce gross merchandise value is projected to exceed $100 billion during the festive season. Flipkart, Amazon India, and Meesho are seeing record orders. Electronics and fashion are top-selling categories.",
+      "source": "Economic Times",
+      "published_at": "2025-11-25T14:00:00Z",
+      "url": "https://economictimes.com/ecommerce-gmv"
+    },
+    {
+      "id": 47,
+      "title": "Zomato achieves profitability, Blinkit drives growth",
+      "content": "Zomato reported its first profitable quarter with Blinkit quick commerce driving growth. The company's consolidated revenue grew 50% year-on-year. Blinkit now operates in 30 cities across India.",
+      "source": "MoneyControl",
+      "published_at": "2025-11-25T15:00:00Z",
+      "url": "https://moneycontrol.com/zomato-profit"
+    },
+    {
+      "id": 48,
+      "title": "NBFC sector liquidity improves after RBI measures",
+      "content": "Non-banking financial companies reported improved liquidity conditions following RBI's supportive measures. Bajaj Finance, Cholamandalam, and Shriram Finance saw credit spread compression. Sector outlook remains positive.",
+      "source": "Business Standard",
+      "published_at": "2025-11-25T16:00:00Z",
+      "url": "https://business-standard.com/nbfc-liquidity"
+    },
+    {
+      "id": 49,
+      "title": "Bajaj Finance crosses 80 million customer milestone",
+      "content": "Bajaj Finance announced crossing 80 million customers, cementing its position as India's largest NBFC. The company added 10 million customers in the last year alone. Digital channels contributed 60% of new acquisitions.",
+      "source": "LiveMint",
+      "published_at": "2025-11-25T17:00:00Z",
+      "url": "https://livemint.com/bajaj-finance"
+    },
+    {
+      "id": 50,
+      "title": "Chemical sector exports decline on global demand weakness",
+      "content": "Indian chemical companies reported declining exports due to weak global demand. SRF, Aarti Industries, and PI Industries are facing headwinds. Companies are focusing on domestic market expansion to offset export weakness.",
+      "source": "Financial Express",
+      "published_at": "2025-11-25T18:00:00Z",
+      "url": "https://financialexpress.com/chemical-exports"
+    }
+  ]
+}
