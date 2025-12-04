@@ -28,7 +28,7 @@ class LLMService:
             return
         
         genai.configure(api_key=settings.google_api_key)
-        self._model = genai.GenerativeModel('gemini-1.5-flash')
+        self._model = genai.GenerativeModel('gemini-2.5-flash')
         print("Gemini LLM initialized successfully")
     
     def is_available(self) -> bool:
